@@ -23,3 +23,8 @@ frontend/.env.local
 frontend/tsconfig.tsbuildinfo
 
 .DS_Store
+
+# Editors and logs
+.idea/
+.vscode/
+*.log
